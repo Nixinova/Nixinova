@@ -41,7 +41,11 @@
 * [Minecraft-Versions](https://github.com/Nixinova/Minecraft-Versions) – a complete list of all *Minecraft* versions.
 
 ### Extensions
+**VS Code:**
 * [Inlay-Regex](https://github.com/Nixinova/Inlay-Regex) – preview regular expressions as hints in the editor.
+
+**Google Chrome:**
+* [GenreStackFM](https://github.com/Nixinova/GenreStackFM) – apply a visual hierarchy to Last.fm genre tags.
 
 ### Apps
 * [CarstFM](https://github.com/Nixinova/CarstFM) – an Android Auto dashboard for your currently playing Last.fm track.
