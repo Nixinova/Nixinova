@@ -26,6 +26,12 @@
   * [Website](https://github.com/CarbonChess/Website) – source code of the [CarbonChess website](https://carbonchess.com).
   * [FenFurnace](https://github.com/CarbonChess/FenFurnace) – a chess move validator.
 
+### Websites
+* [Website](https://github.com/Nixinova/Website) – source code of my website, [Nixinova.com](https://nixinova.com).
+* [NovaLightshow](https://github.com/Nixinova/NovaLightshow) – a website for previewing TextMate grammar files.
+* [WikiMax](https://github.com/Nixinova/WikiMax) – consolidate your wiki browsing experience.
+* [Forj](https://github.com/Nixinova/Forj) – a bug repository for *Reforj*, hosted at [bugs.reforj.dev](https://bugs.reforj.dev).
+
 ### Node Packages
 * [resourcepacker](https://github.com/Nixinova/resourcepacker) – easily package *Minecraft* resource packs into a clean output folder.
 * [pack-format](https://github.com/Nixinova/pack-format) – retrieve the pack format of any *Minecraft* version.
@@ -62,10 +68,6 @@ Mods, data packs, resource packs, etc.
 * [VersioningSchema](https://github.com/Nixinova/VersioningSchema) – a schema for defining the semantics of a user-defined version format.
 
 ### Miscellaneous
-* [Website](https://github.com/Nixinova/Website) – source code of my website, [Nixinova.com](https://nixinova.com).
-* [Forj](https://github.com/Nixinova/Forj) – a bug repository for *Reforj*, hosted at [bugs.reforj.dev](https://bugs.reforj.dev).
-* [WikiMax](https://github.com/Nixinova/WikiMax) – consolidate your wiki browsing experience.
 * [Nouva](https://github.com/Nixinova/Nouva) – a custom programming language based on ECMAScript.
 * [NovaGrammars](https://github.com/Nixinova/NovaGrammars) – various TextMate syntax highlighting grammar files.
-* [NovaLightshow](https://github.com/Nixinova/NovaLightshow) – a website for previewing TextMate grammar files.
 * [NZPolls](https://github.com/Nixinova/nzpolls) – New Zealand election polling data aggregation.
